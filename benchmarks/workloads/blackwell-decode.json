@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "name": "blackwell-decode-v1",
+  "description": "Single-query warm persistent contexts; complete append/attention/merge wall time. Shapes and seeds frozen for candidate comparisons.",
+  "required_cuda_capability": [10, 0],
+  "cases": [
+    {"id": "tail_guard", "shape": [2, 4, 2, 65, 17], "seed": 490},
+    {"id": "single_short", "shape": [1, 8, 2, 1024, 64], "seed": 491},
+    {"id": "single_long", "shape": [1, 8, 2, 8192, 64], "seed": 492},
+    {"id": "single_32k", "shape": [1, 8, 2, 32768, 128], "seed": 493},
+    {"id": "many_heads", "shape": [1, 32, 8, 8192, 128], "seed": 494},
+    {"id": "batch_four", "shape": [4, 8, 2, 4096, 128], "seed": 495},
+    {"id": "batch_eight", "shape": [8, 16, 4, 8192, 128], "seed": 496},
+    {"id": "page_tail", "shape": [4, 16, 4, 8193, 64], "seed": 497}
+  ]
+}

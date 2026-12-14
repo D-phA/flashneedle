@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+*.so
+*.dylib
+.venv/
+.pytest_cache/
+build/
+/data/
+artifacts/
+.DS_Store
+# never commit needle itself
+/needle-private/
+/*PRIVATE*/
